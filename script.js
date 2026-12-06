@@ -8,9 +8,9 @@
    - 마우스가 책 영역을 벗어나면    → 책이 다시 닫힘
    ========================================================= */
 $(function () {
-  // 0) 1440×900 포스터를 창 크기에 맞춰 통째로 축소/확대 (레이아웃은 그대로)
+  // 0) 1440×760 포스터를 창 크기에 맞춰 통째로 축소/확대 (레이아웃은 그대로)
   function fitPoster() {
-    var fit = Math.min(window.innerWidth / 1440, window.innerHeight / 900);
+    var fit = Math.min(window.innerWidth / 1440, window.innerHeight / 760);
     document.documentElement.style.setProperty('--fit', fit);
   }
   $(window).on('resize', fitPoster);
